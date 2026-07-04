@@ -1,5 +1,5 @@
 # 🎵 Digital Music Store: Advanced SQL Business Analysis
-
+![Database Schema](Chinook_Schema.png)
 **[🔗 Click Here to View the SQL Queries Repository](Music_Store_Advanced_Queries.sql)**
 
 ## 🎯 Project Objective
