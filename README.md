@@ -1,6 +1,6 @@
 # 🎵 Digital Music Store: Advanced SQL Business Analysis
 
-**[🔗 Click Here to View the SQL Queries Repository](ضع_رابط_ملف_الاكواد_هنا)**
+**[🔗 Click Here to View the SQL Queries Repository](Music_Store_Advanced_Queries.sql)**
 
 ## 🎯 Project Objective
 To conduct a comprehensive business analysis for a global digital music retailer using Advanced SQL (Google BigQuery). The project aims to unravel a highly relational database (Chinook) to extract actionable insights regarding product profitability, global customer behavior, employee sales performance, and monthly revenue growth tracking.
